@@ -1,3 +1,6 @@
 [submodule "Assignment-WebFramework"]
 	path = Assignment-WebFramework
 	url = https://github.com/alishazaharani/Assignment-WebFramework.git
+[submodule "Mitra_Buana.id2"]
+	path = Mitra_Buana.id2
+	url = https://github.com/trty673/Mitra_Buana.id2.git
