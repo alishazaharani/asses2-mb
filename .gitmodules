@@ -4,3 +4,6 @@
 [submodule "Mitra_Buana.id2"]
 	path = Mitra_Buana.id2
 	url = https://github.com/trty673/Mitra_Buana.id2.git
+[submodule "Pearl"]
+	path = Pearl
+	url = https://github.com/mutii12/Pearl
